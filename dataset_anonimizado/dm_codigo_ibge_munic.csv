@@ -1,0 +1,28 @@
+id_ibge;uf;estado;grande_regiao;capital
+12;AC;Acre;Norte;Rio Branco
+27;AL;Alagoas;Nordeste;Maceió
+13;AM;Amazonas;Norte;Manaus
+16;AP;Amapá;Norte;Macapá
+29;BA;Bahia;Nordeste;Salvador
+23;CE;Ceará;Nordeste;Fortaleza
+53;DF;Distrito Federal;Centro-Oeste;Brasília
+32;ES;Espírito Santo;Sudeste;Vitória
+52;GO;Goiás;Centro-Oeste;Goiânia
+21;MA;Maranhão;Nordeste;São Luís
+31;MG;Minas Gerais;Sudeste;Belo Horizonte
+50;MS;Mato Grosso do Sul;Centro-Oeste;Campo Grande
+51;MT;Mato Grosso;Centro-Oeste;Cuiabá
+15;PA;Pará;Norte;Belém
+25;PB;Paraíba;Nordeste;João Pessoa
+26;PE;Pernambuco;Nordeste;Recife
+22;PI;Piauí;Nordeste;Teresina
+41;PR;Paraná;Sul;Curitiba
+33;RJ;Rio de Janeiro;Sudeste;Rio de Janeiro
+24;RN;Rio Grande do Norte;Nordeste;Natal
+43;RS;Rio Grande do Sul;Sul;Porto Velho
+11;RO;Rondônia;Norte;Boa Vista
+14;RR;Roraima;Norte;Porto Alegre
+42;SC;Santa Catarina;Sul;Florianópolis
+28;SE;Sergipe;Nordeste;Aracaju
+35;SP;São Paulo;Sudeste;São Paulo
+17;TO;Tocantins;Norte;Palmas

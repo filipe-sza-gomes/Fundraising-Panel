@@ -1,7 +1,7 @@
 # 📊 Fundraising Panel — Análise de Captação, Inadimplência e Cancelamento
 ## 1. Visão Geral
 
-Este projeto consiste no desenvolvimento de um dashboard analítico completo para monitoramento da performance de captação de recursos, com foco na redução da inadimplência e dos cancelamentos de doadores.
+Este projeto consiste no desenvolvimento de um modelo de Business Intelligence (BI) completo para monitoramento da performance de captação de recursos. O modelo foi estruturado com foco na análise de inadimplência e cancelamento de doadores, bem como na compreensão do perfil da base, permitindo identificar padrões de comportamento e orientar a otimização dos canais de captação. A partir das análises, é possível direcionar estratégias para aquisição de doadores com menor propensão ao churn e maior tempo de permanência.
 
 O estudo foi desenvolvido a partir de uma demanda real de negócio, com o objetivo de:
 

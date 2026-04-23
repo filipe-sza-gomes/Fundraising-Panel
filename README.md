@@ -51,13 +51,21 @@ O projeto foi estruturado em três pilares:
 
 Estrutura em modelo estrela:
 
-- Dimensão
+- Tabelas fato:
+    - ft_contratos (eventos de entrada/saída)
+    - ft_titulos (pagamentos e inadimplência)
+    - ft_escadinha (resumo dos eventos de entrado/saída)
+- Tabelas dimensão:
     - dm_canal_recrutamento
     - dm_codigo_ufs
-- Fatos
-    - ft_contratos (eventos de entrada/saída)
-    - ft_escadinha (resumo dos eventos de entrado/saída)
-    - ft_titulos (pagamentos e inadimplência)
+    - calendario
+- Tabelas auxiliares:
+    - Medidas
+    - KPIs
+    - Meta_colunas
+    - Meta_medida
+    - Meta_relacionamentos
+    - Meta_tabelas
 
 ## 5. Tratamento de Dados Sensíveis
 
@@ -93,6 +101,8 @@ Inclui:
 - Relação entre recrutamento e cancelamento
 - Tendência de inadimplência
 
+![alt text](image.png)
+
 ### 6.2. Perfil do Doador
 
 Análise demográfica e comportamental:
@@ -106,6 +116,11 @@ Análise demográfica e comportamental:
 Objetivo:
 
 **Identificar o perfil de doadores mais estáveis e longevos**
+
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
 
 ### 6.3. Cancelamentos
 
@@ -123,6 +138,9 @@ Inclui também:
 - Tempo médio até cancelamento
 - Análise por coorte (ano de entrada)
 
+![alt text](image-5.png)
+![alt text](image-6.png)
+
 ### 6.4. Performance de Captação
 
 Avaliação dos canais de aquisição:
@@ -134,6 +152,8 @@ Avaliação dos canais de aquisição:
 Objetivo:
 
 **Entender eficiência e qualidade dos canais de captação**
+
+![alt text](image-7.png)
 
 ## 7. Principais Insights
 

@@ -1,0 +1,287 @@
+ID;Name;Table;DataType;DataCategory;Description;IsHidden;IsUnique;IsKey;IsNullable;Alignment;SummarizeBy;ColumnStorage;Type;SourceColumn;Expression;FormatString;IsAvailableInMDX;SortByColumn;GroupingBehavior;SourceProviderType;DisplayFolder;AlternateOf;LineageTag
+1052305;status_contrato;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Data;status_contrato;;;True;;GroupOnValue;;;;b9355c33-a955-4b9c-8da3-85905b7215cb
+1052314;sexo;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Data;sexo;;;True;;GroupOnValue;;;;73870c6c-7182-41fe-a9b9-905405005795
+1052316;municipio;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Data;municipio;;;True;;GroupOnValue;;;;f9304682-3fad-4245-8c49-d46c65328fb9
+1052317;uf;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Data;uf;;;True;;GroupOnValue;;;;70256f84-6dc8-414e-acdf-f1490c62f9ea
+1052319;forma_pagamento;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Data;forma_pagamento;;;True;;GroupOnValue;;;;79d08dc2-3b43-4cf7-ae32-8e814d4ba9c1
+1052320;periodicidade_pagamento;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Data;periodicidade_pagamento;;;True;;GroupOnValue;;;;7855eec6-3003-48dd-a180-8acfefd7c4ca
+1052338;motivo_cancelamento;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Data;motivo_cancelamento;;;True;;GroupOnValue;;;;a0e383b5-ca7a-4a82-8915-5cbc930f97a7
+1052340;canal_de_captacao;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Data;canal_de_captacao;;;True;;GroupOnValue;;;;af96994b-d90c-4a00-b5f3-eaaa6b9b7fba
+1217038;canal_cancelamento;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Data;canal_cancelamento;;;True;;GroupOnValue;;;;11e32a2b-5104-4d8f-8ca5-afeb2a9020ea
+1052347;status_pagamento;ft_titulos;Text;Regular;;False;False;False;True;Default;None;;Data;status_pagamento;;;True;;GroupOnValue;;;;44918d95-ef30-4d34-956e-ef2c4834b4eb
+1052364;status_contrato;ft_titulos;Text;Regular;;False;False;False;True;Default;None;;Data;status_contrato;;;True;;GroupOnValue;;;;6feef431-4f87-418f-87ec-f55492dbe977
+1052386;forma_pagamento;ft_titulos;Text;Regular;;False;False;False;True;Default;None;;Data;forma_pagamento;;;True;;GroupOnValue;;;;c2e5f602-b044-4316-86cb-d207c5c40696
+1052387;canal_de_captacao;ft_titulos;Text;Regular;;False;False;False;True;Default;None;;Data;canal_de_captacao;;;True;;GroupOnValue;;;;e8064971-c490-4e0a-a6ec-bdfc643fd54b
+1072939;Doadores Pagantes no Mês 001;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 001;;;True;;GroupOnValue;;;;be908f7c-5ee8-4f09-b9c3-3a59a3cf565d
+1072940;Doadores Pagantes no Mês 002;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 002;;;True;;GroupOnValue;;;;da40e143-ddcc-4014-9a6c-2d640aad1740
+1072941;Doadores Pagantes no Mês 003;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 003;;;True;;GroupOnValue;;;;9ba29cfe-c84e-4e71-9b9c-6c6f749b9b87
+1072942;Doadores Pagantes no Mês 004;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 004;;;True;;GroupOnValue;;;;2e2a4b9f-3119-4b77-a54a-2c2828973be7
+1072943;Doadores Pagantes no Mês 005;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 005;;;True;;GroupOnValue;;;;b59e3feb-4753-480c-932b-77bc4aa07ba5
+1072944;Doadores Pagantes no Mês 006;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 006;;;True;;GroupOnValue;;;;d10f6fb7-6d05-41ea-ae89-aee01dea585a
+1072945;Doadores Pagantes no Mês 007;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 007;;;True;;GroupOnValue;;;;90c8ab5f-9234-4a70-86f1-1af940784fcc
+1072946;Doadores Pagantes no Mês 008;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 008;;;True;;GroupOnValue;;;;c6dc9315-fa98-47d3-b7a6-812f6c0abc72
+1072947;Doadores Pagantes no Mês 009;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 009;;;True;;GroupOnValue;;;;fc1ceddc-96be-4611-a5cd-be3e3ad29650
+1072948;Doadores Pagantes no Mês 010;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Doadores Pagantes no Mês 010;;;True;;GroupOnValue;;;;5a19a08c-7a72-4126-a96a-40fcbe8bafcf
+1072949;Inadimplência no Último Mês da Pesquisa;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Inadimplência no Último Mês da Pesquisa;;;True;;GroupOnValue;;;;b8482214-a2cc-4255-b2f5-87b3dbf5ef5c
+1072953;Diferencial Pagamento no Mês 002;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Diferencial Pagamento no Mês 002;;;True;;GroupOnValue;;;;2cd02b12-fe2c-4d71-80b4-54d2a4c52651
+1072954;Diferencial Pagamento no Mês 003;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Diferencial Pagamento no Mês 003;;;True;;GroupOnValue;;;;048587e6-2dbd-4e0a-98c8-1c6ae3e2a1be
+1072955;Diferencial Pagamento no Mês 004;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Diferencial Pagamento no Mês 004;;;True;;GroupOnValue;;;;80366202-1964-4980-a6c4-0628fc16a735
+1072956;Diferencial Pagamento no Mês 005;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Diferencial Pagamento no Mês 005;;;True;;GroupOnValue;;;;a9f46124-e054-422e-9578-2397812b32f5
+1072957;Diferencial Pagamento no Mês 006;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Diferencial Pagamento no Mês 006;;;True;;GroupOnValue;;;;f318f552-202c-4012-a953-819cd130f73e
+1072958;Diferencial Pagamento no Mês 007;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Diferencial Pagamento no Mês 007;;;True;;GroupOnValue;;;;86f14c47-b674-4359-bdd5-038778c4e265
+1072959;Diferencial Pagamento no Mês 008;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Diferencial Pagamento no Mês 008;;;True;;GroupOnValue;;;;39c7e09e-668e-4f26-9b60-596134b72714
+1072960;Diferencial Pagamento no Mês 009;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Diferencial Pagamento no Mês 009;;;True;;GroupOnValue;;;;7633d41d-1dda-40ff-8ca9-ca8142716603
+1072961;Diferencial Pagamento no Mês 010;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Diferencial Pagamento no Mês 010;;;True;;GroupOnValue;;;;3d415c13-9b95-428d-8d83-87cd47e45529
+1072964;Receitas no Mês 002;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Receitas no Mês 002;;;True;;GroupOnValue;;;;fe4c43e1-2287-46be-a52a-734b769795f9
+1072965;Receitas no Mês 003;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Receitas no Mês 003;;;True;;GroupOnValue;;;;249619d8-ed95-4853-b7ad-44da391a9bc4
+1072966;Receitas no Mês 004;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Receitas no Mês 004;;;True;;GroupOnValue;;;;5e3d3f60-53bf-4ada-a0ae-28949aa570b6
+1072967;Receitas no Mês 005;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Receitas no Mês 005;;;True;;GroupOnValue;;;;fa6bed42-df65-444e-88dc-d8df0486d6e9
+1072968;Receitas no Mês 006;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Receitas no Mês 006;;;True;;GroupOnValue;;;;e216efc4-13b6-423f-b744-929cc71bcf31
+1072969;Receitas no Mês 007;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Receitas no Mês 007;;;True;;GroupOnValue;;;;0f9ab287-5acb-4bda-a40d-d5a69ce97294
+1072970;Receitas no Mês 008;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Receitas no Mês 008;;;True;;GroupOnValue;;;;69cf0527-ecf5-4b34-8c5d-b8d82ef8c090
+1072971;Receitas no Mês 009;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Receitas no Mês 009;;;True;;GroupOnValue;;;;9ae820e0-577f-416c-9b6d-2433e31a91a3
+1072972;Receitas no Mês 010;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;Receitas no Mês 010;;;True;;GroupOnValue;;;;5fc7042a-613d-4fff-9730-91157fe33fd5
+1345990;canal_captacao;ft_escadinha;Text;Regular;;False;False;False;True;Default;None;;Data;canal_captacao;;;True;;GroupOnValue;;;;9346c00f-07f8-4ee7-b122-87b411ee91ba
+1151109;estado;dm_codigo_ufs;Text;Regular;;False;False;False;True;Default;None;;Data;estado;;;True;;GroupOnValue;;;;6408e680-20ca-4ce4-a1d0-69960560e23a
+1151110;grande_regiao;dm_codigo_ufs;Text;Regular;;False;False;False;True;Default;None;;Data;grande_regiao;;;True;;GroupOnValue;;;;0812cd0f-1816-42d9-a61f-1c8d696bb46d
+1232562;id_ibge;dm_codigo_ufs;Text;Regular;;False;False;False;True;Default;None;;Data;id_ibge;;;True;;GroupOnValue;;;;49f39005-78cc-411f-b6e2-efa2d87fa5ba
+1232563;capital;dm_codigo_ufs;Text;Regular;;False;False;False;True;Default;None;;Data;capital;;;True;;GroupOnValue;;;;ee64a582-5295-4e44-9c9f-aa702808084f
+1315570;Model;Meta_tabelas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Model;;;True;;GroupOnValue;;;;efc97218-3f35-4b93-be5c-169fc231a3af
+1315572;DataCategory;Meta_tabelas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;DataCategory;;;True;;GroupOnValue;;;;ed687394-1d58-4d60-bf89-9cf8f5824b57
+1315574;Description;Meta_tabelas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Description;;;True;;GroupOnValue;;;;7ff4d19f-0642-47f7-be9e-ee8080e91f53
+1315578;StorageMode;Meta_tabelas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;StorageMode;;;True;;GroupOnValue;;;;6734747d-4a4d-473a-8f24-dae30888ce35
+1315580;TableStorage;Meta_tabelas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;TableStorage;;;True;;GroupOnValue;;;;e5d97805-0579-4e08-863e-a653661e93c7
+1315582;Expression;Meta_tabelas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Expression;;;True;;GroupOnValue;;;;d0275402-062d-413d-a329-75a055340dfc
+1315590;LineageTag;Meta_tabelas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;LineageTag;;;True;;GroupOnValue;;;;8616f8f2-ddf6-476b-bbb3-b09eec3b423c
+1317018;Name;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Name;;;True;;GroupOnValue;;;;abd2b75a-e777-4322-85b1-f362fc16cda0
+1317020;Table;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Table;;;True;;GroupOnValue;;;;bc4ed4bf-d40c-4fa3-b1eb-8e965f2fb46f
+1317022;DataType;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;DataType;;;True;;GroupOnValue;;;;357afaa9-6a5f-4386-a5c2-23cb9dd5858d
+1317024;DataCategory;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;DataCategory;;;True;;GroupOnValue;;;;2683d54c-81ca-4b94-8ed8-49151e83c73b
+1317026;Description;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Description;;;True;;GroupOnValue;;;;638228ff-8310-47e3-9238-74bc10a62749
+1317036;Alignment;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Alignment;;;True;;GroupOnValue;;;;33093d2e-fc84-4573-901e-fa2f7e3a646f
+1317038;SummarizeBy;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;SummarizeBy;;;True;;GroupOnValue;;;;ec3ea2fd-d86c-4b67-abec-8f8e6b52b7ab
+1317040;ColumnStorage;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;ColumnStorage;;;True;;GroupOnValue;;;;462409ba-d08b-4daa-8a23-63ff2deb3119
+1317042;Type;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Type;;;True;;GroupOnValue;;;;9b4d238d-8617-4400-83c1-6639f510bc48
+1317044;SourceColumn;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;SourceColumn;;;True;;GroupOnValue;;;;5fb54c72-382f-47bb-9ca9-764a1ff7fa88
+1317046;Expression;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Expression;;;True;;GroupOnValue;;;;958bbe01-cd41-4c46-a4c8-f52b617f9a3b
+1317048;FormatString;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;FormatString;;;True;;GroupOnValue;;;;87a128b0-581a-4e73-9326-dc1e1e0d26d1
+1317052;SortByColumn;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;SortByColumn;;;True;;GroupOnValue;;;;f07a114b-a500-49d7-80e2-592b8117b7b6
+1317054;GroupingBehavior;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;GroupingBehavior;;;True;;GroupOnValue;;;;b46af19e-b6ee-4673-8af8-56543ecc5a5b
+1317056;SourceProviderType;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;SourceProviderType;;;True;;GroupOnValue;;;;f3979fd7-d558-4399-a8c6-8b8d3a67d9b1
+1317058;DisplayFolder;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;DisplayFolder;;;True;;GroupOnValue;;;;42f1f060-6746-4163-9f48-a416cf2e86e4
+1317060;AlternateOf;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;AlternateOf;;;True;;GroupOnValue;;;;eb4790eb-91db-499c-a07b-66a54d4c92a8
+1317062;LineageTag;Meta_colunas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;LineageTag;;;True;;GroupOnValue;;;;bb5f28b6-d8ee-4c1d-80e2-bc32b2f9aeb3
+1321867;Name;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Name;;;True;;GroupOnValue;;;;5c05bcfc-a760-47b7-93b3-87cf66e7e240
+1321869;Relationship;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Relationship;;;True;;GroupOnValue;;;;f2b42a1d-ddb6-446e-befa-08d2c341cc9a
+1321871;Model;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Model;;;True;;GroupOnValue;;;;fe4ed4a4-a5d6-47b0-a95d-961cd34c4b22
+1321875;CrossFilteringBehavior;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;CrossFilteringBehavior;;;True;;GroupOnValue;;;;60d915a9-b477-4255-af08-2f1c99eff7af
+1321879;FromTable;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;FromTable;;;True;;GroupOnValue;;;;9bf7aaa7-5f7c-47f6-ae83-e72bdb958be4
+1321881;FromColumn;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;FromColumn;;;True;;GroupOnValue;;;;d60703d7-7280-41a3-9a11-d993cda85657
+1321883;FromCardinality;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;FromCardinality;;;True;;GroupOnValue;;;;7ef570c2-feb1-4673-a662-92370b7ed2be
+1321885;ToTable;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;ToTable;;;True;;GroupOnValue;;;;701806ac-6dc1-4a7f-ad75-c395f54124e4
+1321887;ToColumn;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;ToColumn;;;True;;GroupOnValue;;;;4f57f97d-4326-49e8-ad49-3aed9d877139
+1321889;ToCardinality;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;ToCardinality;;;True;;GroupOnValue;;;;a961d210-43fc-4cd6-a9c7-2c54e719fa45
+1321891;State;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;State;;;True;;GroupOnValue;;;;459c4488-9b27-46ee-9c25-5974fa1dc5fc
+1321893;SecurityFilteringBehavior;Meta_relacionamentos;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;SecurityFilteringBehavior;;;True;;GroupOnValue;;;;de0ec6b3-03bc-46ed-bcf0-8a32104b425b
+1324923;Name;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Name;;;True;;GroupOnValue;;;;f4bf500f-b983-47ce-88d7-45ecc779d7ab
+1324925;Table;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Table;;;True;;GroupOnValue;;;;472b9602-2286-47f3-be14-11d61a69519e
+1324927;Description;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Description;;;True;;GroupOnValue;;;;4b68bf25-58f7-476c-b4ef-b19df10d595c
+1324929;DataType;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;DataType;;;True;;GroupOnValue;;;;1df8f708-aac4-4212-9391-8721bad1e71a
+1324931;Expression;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;Expression;;;True;;GroupOnValue;;;;215ba072-2882-4842-8e17-483dddd7a6ce
+1324933;FormatString;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;FormatString;;;True;;GroupOnValue;;;;771f701c-ad02-46cf-8b08-e518dca1d0eb
+1324937;State;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;State;;;True;;GroupOnValue;;;;891a36de-52d9-49f1-851e-b15345acfc5c
+1324943;DisplayFolder;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;DisplayFolder;;;True;;GroupOnValue;;;;3fd12321-05bd-4831-a2f6-3a09d587b978
+1324945;DetailRowsDefinition;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;DetailRowsDefinition;;;True;;GroupOnValue;;;;392a258e-8a59-422e-8fa9-6fee326527a1
+1324947;DataCategory;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;DataCategory;;;True;;GroupOnValue;;;;3e23e1cb-60e6-44db-8d46-c7fc5ec99904
+1324949;FormatStringDefinition;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;FormatStringDefinition;;;True;;GroupOnValue;;;;3fba9318-959c-4009-86d5-44364e562f55
+1324951;LineageTag;Meta_medidas;Text;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;LineageTag;;;True;;GroupOnValue;;;;fe7b1ceb-a207-4537-af6f-c6271980a139
+1140700;canal_captacao;dm_canal_recrutamento;Text;Regular;;False;True;False;False;Default;None;;Data;canal_captacao;;;True;;GroupOnValue;;;;e8c1a7aa-37df-4612-885a-a9699cfb0a61
+1232561;uf;dm_codigo_ufs;Text;Regular;;False;True;False;False;Default;None;;Data;uf;;;True;;GroupOnValue;;;;56f1f123-a3ef-4612-8f2a-80c635f16807
+1315568;Name;Meta_tabelas;Text;Regular;;False;True;False;False;Default;None;;CalculatedTableColumn;Name;;;True;;GroupOnValue;;;;66d55ab4-466a-4fce-ba5f-72a0a091d2e3
+1052339;valor_doacao;ft_contratos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;valor_doacao;;;True;;GroupOnValue;;;;e39e23e7-3e86-4e7a-bef5-9e74f1567fce
+1052341;n_titulos;ft_contratos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;n_titulos;;;True;;GroupOnValue;;;;5eb6a517-9944-4b02-adb0-4c9c1c01005a
+1052342;valor_titulos;ft_contratos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;valor_titulos;;;True;;GroupOnValue;;;;c31d6b31-d047-41be-923f-c630be11c725
+1052343;n_titulos_pagos;ft_contratos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;n_titulos_pagos;;;True;;GroupOnValue;;;;690b0c1a-12d6-4d02-8872-003fba7d77c0
+1052344;valor_pago;ft_contratos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;valor_pago;;;True;;GroupOnValue;;;;248d1670-f78c-46a9-ad3b-02f3801c8399
+1052381;valor_liquido;ft_titulos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;valor_liquido;;;True;;GroupOnValue;;;;6152d48f-22a5-47cb-b897-978d8590ef49
+1052382;desconto;ft_titulos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;desconto;;;True;;GroupOnValue;;;;35418357-e3b0-40d3-beeb-aff50533e339
+1052383;acrescimo;ft_titulos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;acrescimo;;;True;;GroupOnValue;;;;85b93647-5fda-4470-b006-794fa13ac53e
+1052384;valor_pago;ft_titulos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;valor_pago;;;True;;GroupOnValue;;;;a3d742da-2d72-4fdb-ae1e-4a363e170c4e
+1052385;saldo;ft_titulos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;saldo;;;True;;GroupOnValue;;;;5b1cfabc-945b-43e7-92a0-f36c78aabf20
+1052388;valor_doacao;ft_titulos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;valor_doacao;;;True;;GroupOnValue;;;;7d0cd701-31c4-41a4-9a11-4ebe91b42ddf
+1072950;No Show;ft_escadinha;Number;Regular;;False;False;False;True;Default;Sum;;Data;No Show;;;True;;GroupOnValue;;;;a8774c21-03f8-410c-8c14-168bb471cd6a
+1072951;Atrito 1;ft_escadinha;Number;Regular;;False;False;False;True;Default;Sum;;Data;Atrito 1;;;True;;GroupOnValue;;;;97fd04cc-d8a9-4433-9166-562b38e29dab
+1072952;Atrito 2;ft_escadinha;Number;Regular;;False;False;False;True;Default;Sum;;Data;Atrito 2;;;True;;GroupOnValue;;;;92148b21-3f46-4f8c-9249-b291898e999e
+61949;DATA;calendario;Date;Regular;;False;True;False;False;Default;None;;CalculatedTableColumn;DATA;;Short Date;True;;GroupOnValue;;;;43a00551-1111-495c-b433-48f0e5e12591
+103913;Column;KPIs;Integer;Regular;;False;False;False;True;Default;Sum;;CalculatedTableColumn;Column;;0;True;;GroupOnValue;;;;3771ea9f-dbbe-419f-8279-ef5fa368b4b5
+736153;Column;Medidas;Integer;Regular;;False;False;False;True;Default;Sum;;CalculatedTableColumn;Column;;0;True;;GroupOnValue;;;;191d94db-c4b7-46bc-80dd-9eece82e5012
+838965;Column;Medidas (%);Integer;Regular;;False;False;False;True;Default;Sum;;CalculatedTableColumn;Column;;0;True;;GroupOnValue;;;;45e4cb22-c0b6-4d7c-887f-42c6cf2c77bf
+1052304;id;ft_contratos;Integer;Regular;;False;False;False;True;Default;Sum;;Data;id;;0;True;;GroupOnValue;;;;c9dc157f-1741-4b4d-b5c3-2d9c39b7e1c4
+1052306;DATA;ft_contratos;Date;Regular;;False;False;False;True;Default;None;;Data;DATA;;General Date;True;;GroupOnValue;;;;ed731a82-3fae-4d5e-9728-6e061bc69a4b
+1052315;idade;ft_contratos;Integer;Regular;;False;False;False;True;Default;Sum;;Data;idade;;0;True;;GroupOnValue;;;;7df07537-fb35-419c-bf60-f55b73d9ba98
+1052318;dia_pagamento;ft_contratos;Integer;Regular;;False;False;False;True;Default;Sum;;Data;dia_pagamento;;0;True;;GroupOnValue;;;;c5bc6ad2-d4af-40fd-a013-0ae28341c800
+1052321;data_vigencia;ft_contratos;Date;Regular;;False;False;False;True;Default;None;;Data;data_vigencia;;Long Date;True;;GroupOnValue;;;;f847c3a7-0339-4725-bd9e-a843b9eb79db
+1052329;data_cancelamento;ft_contratos;Date;Regular;;False;False;False;True;Default;None;;Data;data_cancelamento;;Long Date;True;;GroupOnValue;;;;2d1d6679-6d08-4874-bff0-ffc12ace8c88
+1085465;Ano;ft_contratos;Integer;Regular;;False;False;False;True;Default;Sum;;Data;Ano;;0;True;;GroupOnValue;;;;26e2eaac-d52c-4507-adda-b61ebf1af3a8
+1094923;Mês;ft_contratos;Integer;Regular;;False;False;False;True;Default;Sum;;Data;Mês;;0;True;;GroupOnValue;;;;e30dc1a0-0d48-4281-afc2-d9135355f20f
+1105352;n_titulos_inadimplentes;ft_contratos;Currency;Regular;;False;False;False;True;Default;Sum;;Data;n_titulos_inadimplentes;;"""R$""\ #,0.###############;-""R$""\ #,0.###############;""R$""\ #,0.###############";True;;GroupOnValue;;;;ea633cd0-7e27-4d8b-a4e1-b6b01f0d0870
+1052345;id_titulo;ft_titulos;Integer;Regular;;False;False;False;True;Default;Sum;;Data;id_titulo;;0;True;;GroupOnValue;;;;e2df9bc9-762b-40f6-8cc0-1fe213acdc80
+1052346;id_doador;ft_titulos;Integer;Regular;;False;False;False;True;Default;Sum;;Data;id_doador;;0;True;;GroupOnValue;;;;ce2a2238-338a-480c-81c1-0c7847926256
+1052348;data_referencia;ft_titulos;Date;Regular;;False;False;False;True;Default;None;;Data;data_referencia;;General Date;True;;GroupOnValue;;;;4fcaad05-78e8-4074-8c35-fe3d410c73be
+1052356;data_vencimento;ft_titulos;Date;Regular;;False;False;False;True;Default;None;;Data;data_vencimento;;General Date;True;;GroupOnValue;;;;b98f8031-2fea-4462-b0e1-dbe2de93b5ef
+1052365;data_baixa;ft_titulos;Date;Regular;;False;False;False;True;Default;None;;Data;data_baixa;;Long Date;True;;GroupOnValue;;;;5ef354e3-b459-4ad6-bb47-093c06af3afd
+1052373;data_credito;ft_titulos;Date;Regular;;False;False;False;True;Default;None;;Data;data_credito;;Long Date;True;;GroupOnValue;;;;12d54077-c24c-46f2-be54-47aa8b2bb51f
+1117053;Mês;ft_titulos;Integer;Regular;;False;False;False;True;Default;Sum;;Data;Mês;;0;True;;GroupOnValue;;;;bf0ab653-bbaf-471b-8b69-6cc44c2e58dd
+1117054;Ano;ft_titulos;Integer;Regular;;False;False;False;True;Default;Sum;;Data;Ano;;0;True;;GroupOnValue;;;;88167f7a-d9f2-4bb1-a704-b8a6c1f5dfdd
+1072936;Doadores Recrutados no Mês;ft_escadinha;Integer;Regular;;False;False;False;True;Default;Sum;;Data;Doadores Recrutados no Mês;;0;True;;GroupOnValue;;;;a8a27788-ab6f-4f3b-b21f-0d70f8897517
+1072937;Doadores Cancelados;ft_escadinha;Integer;Regular;;False;False;False;True;Default;Sum;;Data;Doadores Cancelados;;0;True;;GroupOnValue;;;;10686324-e030-4f70-b64b-9ac0d1e168ba
+1072938;Doadores Ativos;ft_escadinha;Integer;Regular;;False;False;False;True;Default;Sum;;Data;Doadores Ativos;;0;True;;GroupOnValue;;;;bc91345b-b5de-48cd-92b9-cf482ea182d5
+1072962;Receita Acumulada por Grupo de Doadores;ft_escadinha;Currency;Regular;;False;False;False;True;Default;Sum;;Data;Receita Acumulada por Grupo de Doadores;;"""R$""\ #,0.###############;-""R$""\ #,0.###############;""R$""\ #,0.###############";True;;GroupOnValue;;;;f835692e-a377-435f-a814-9671cc94729a
+1072963;Receitas no Mês 001;ft_escadinha;Currency;Regular;;False;False;False;True;Default;Sum;;Data;Receitas no Mês 001;;"""R$""\ #,0.###############;-""R$""\ #,0.###############;""R$""\ #,0.###############";True;;GroupOnValue;;;;da3f6369-2754-47c8-9806-f5dacb9ad29f
+1345989;DATA;ft_escadinha;Date;Regular;;False;False;False;True;Default;None;;Data;DATA;;Long Date;True;;GroupOnValue;;;;47078f8b-dae0-4833-8dfb-88f19ce7a386
+1140699;id_canal_captacao;dm_canal_recrutamento;Integer;Regular;;False;False;False;True;Default;Sum;;Data;id_canal_captacao;;0;True;;GroupOnValue;;;;9a6e72ff-09e8-4cde-81f4-12715d66b8cb
+1315566;id;Meta_tabelas;Integer;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;id;;0;True;;GroupOnValue;;;;71659f9f-03ca-40c4-927d-0bd5081a2104
+1315576;IsHidden;Meta_tabelas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsHidden;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;5c6c6194-43c7-4ac6-9137-181578ac7880
+1315584;ShowAsVariationOnly;Meta_tabelas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;ShowAsVariationOnly;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;e2fa0c4d-737d-4c8c-a636-56127a89b4eb
+1315586;IsPrivate;Meta_tabelas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsPrivate;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;0c11ecf0-93b4-4de7-8bce-213ff9a1b98d
+1315588;CalculationGroupPrecedence;Meta_tabelas;Integer;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;CalculationGroupPrecedence;;0;True;;GroupOnValue;;;;0ddb61f6-dfae-4b5a-ac96-5500dfa433bf
+1317016;id;Meta_colunas;Integer;Regular;;False;False;False;True;Default;Count;;CalculatedTableColumn;id;;0;True;;GroupOnValue;;;;fb28d927-a309-4580-af58-10b0626d9abf
+1317028;IsHidden;Meta_colunas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsHidden;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;03aaec9d-8368-43fc-828f-af773d87877c
+1317030;IsUnique;Meta_colunas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsUnique;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;d121448c-596b-49c6-b423-45f48f912123
+1317032;IsKey;Meta_colunas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsKey;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;5602c873-b18d-4881-a252-b85061c7d246
+1317034;IsNullable;Meta_colunas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsNullable;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;f219a40e-0bf3-49f1-8e76-25b4c556d50f
+1317050;IsAvailableInMDX;Meta_colunas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsAvailableInMDX;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;f85658e0-de8b-4103-a54b-7fab43ad6c0a
+1321865;id;Meta_relacionamentos;Integer;Regular;;False;False;False;True;Default;Count;;CalculatedTableColumn;id;;0;True;;GroupOnValue;;;;483a9c46-477a-4b61-b35e-dba7f9e3333c
+1321873;IsActive;Meta_relacionamentos;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsActive;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;38726f6e-943a-495f-9548-8fed9c039547
+1321877;RelyOnReferentialIntegrity;Meta_relacionamentos;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;RelyOnReferentialIntegrity;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;978ed0fb-d864-48ec-b6e3-78a045371afb
+1324921;id;Meta_medidas;Integer;Regular;;False;False;False;True;Default;Count;;CalculatedTableColumn;id;;0;True;;GroupOnValue;;;;58f7ffb5-52e9-45af-9fc8-08c9f74047c5
+1324935;IsHidden;Meta_medidas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsHidden;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;831121d1-bbc7-493f-922b-88a7b03ddd5e
+1324939;KPIID;Meta_medidas;Integer;Regular;;False;False;False;True;Default;Count;;CalculatedTableColumn;KPIID;;0;True;;GroupOnValue;;;;4b3f5021-5066-41af-805f-0a8bccb8b603
+1324941;IsSimpleMeasure;Meta_medidas;True/False;Regular;;False;False;False;True;Default;None;;CalculatedTableColumn;IsSimpleMeasure;;"""TRUE"";""TRUE"";""FALSE""";True;;GroupOnValue;;;;9763b132-3302-43ef-bb66-5ec82690cd10
+909;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;DateTableTemplate_a9efc2b3-91e7-4948-a795-c71e8756b2ba;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+915;Date;DateTableTemplate_a9efc2b3-91e7-4948-a795-c71e8756b2ba;Date;PaddedDateTableDates;;False;False;False;True;Default;None;;CalculatedTableColumn;Date;;;True;;GroupOnValue;;;;65d96e53-970f-4652-937b-27f1d6812383
+61900;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;calendario;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+103910;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;KPIs;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+197681;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;LocalDateTable_556fa874-73d3-438c-a3e1-7bed54761800;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+197687;Date;LocalDateTable_556fa874-73d3-438c-a3e1-7bed54761800;Date;PaddedDateTableDates;;False;True;False;False;Default;None;;CalculatedTableColumn;Date;;;True;;GroupOnValue;;;;269af7c5-6aa2-4559-be4e-77b2d448edaf
+736150;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;Medidas;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+838962;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;Medidas (%);Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1052238;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;ft_contratos;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1052244;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;LocalDateTable_15608601-22ad-489a-b1a3-27450e1c931a;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1052322;Date;LocalDateTable_15608601-22ad-489a-b1a3-27450e1c931a;Date;PaddedDateTableDates;;False;True;False;False;Default;None;;CalculatedTableColumn;Date;;;True;;GroupOnValue;;;;f7fdb322-447e-4ff3-b680-4b08896f344a
+1052247;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;LocalDateTable_aeecb9fc-d4ae-4804-b8d9-0b85a9924765;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1052330;Date;LocalDateTable_aeecb9fc-d4ae-4804-b8d9-0b85a9924765;Date;PaddedDateTableDates;;False;True;False;False;Default;None;;CalculatedTableColumn;Date;;;True;;GroupOnValue;;;;ccfbc224-d528-4a34-a774-b995335f81d5
+1052250;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;ft_titulos;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1052256;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;LocalDateTable_ce8589f3-dfa9-4139-8e11-949086332468;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1052357;Date;LocalDateTable_ce8589f3-dfa9-4139-8e11-949086332468;Date;PaddedDateTableDates;;False;True;False;False;Default;None;;CalculatedTableColumn;Date;;;True;;GroupOnValue;;;;435c2772-de2c-4fc7-b9b5-b87d02a3df11
+1052259;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;LocalDateTable_a6d5da1c-041b-4447-bd77-8d6249ab9825;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1052366;Date;LocalDateTable_a6d5da1c-041b-4447-bd77-8d6249ab9825;Date;PaddedDateTableDates;;False;True;False;False;Default;None;;CalculatedTableColumn;Date;;;True;;GroupOnValue;;;;b8096af0-10d2-4b17-83b1-b524e9455e8b
+1072921;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;ft_escadinha;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1115806;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;LocalDateTable_043256e3-f5eb-45c3-a213-16960d0bd264;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1115809;Date;LocalDateTable_043256e3-f5eb-45c3-a213-16960d0bd264;Date;PaddedDateTableDates;;False;True;False;False;Default;None;;CalculatedTableColumn;Date;;;True;;GroupOnValue;;;;8c115685-8766-418d-a513-261874e5f903
+1140697;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;dm_canal_recrutamento;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1151105;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;dm_codigo_ufs;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1315132;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;Meta_tabelas;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1316337;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;Meta_colunas;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1320689;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;Meta_relacionamentos;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+1323451;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;Meta_medidas;Integer;RowNumber;;True;True;True;False;Default;Default;;RowNumber;RowNumber-2662979B-1795-4F74-8F37-6A1BA8059B61;;;True;;GroupOnValue;;;;
+916;Ano;DateTableTemplate_a9efc2b3-91e7-4948-a795-c71e8756b2ba;Integer;Years;;False;False;False;True;Default;None;;Calculated;;YEAR([Date]);;True;;GroupOnValue;;;;f55bc47d-eefb-4c18-b26a-61c1a938e8cd
+917;MonthNo;DateTableTemplate_a9efc2b3-91e7-4948-a795-c71e8756b2ba;Integer;MonthOfYear;;False;False;False;True;Default;None;;Calculated;;MONTH([Date]);;True;;GroupOnValue;;;;658f55f9-dcf2-4361-931a-dc21fcec4af2
+918;Mês;DateTableTemplate_a9efc2b3-91e7-4948-a795-c71e8756b2ba;Text;Months;;False;False;False;True;Default;None;;Calculated;;"FORMAT([Date], ""MMMM"")";;True;MonthNo;GroupOnValue;;;;1bd9563a-11dd-4ba9-8dc3-7c7c6a46caad
+919;QuarterNo;DateTableTemplate_a9efc2b3-91e7-4948-a795-c71e8756b2ba;Integer;QuarterOfYear;;False;False;False;True;Default;None;;Calculated;;INT(([MonthNo] + 2) / 3);;True;;GroupOnValue;;;;0e949eb7-6bf9-47ce-a2a4-4369e50e2013
+920;Trimestre;DateTableTemplate_a9efc2b3-91e7-4948-a795-c71e8756b2ba;Text;Quarters;;False;False;False;True;Default;None;;Calculated;;"""Qtr "" & [QuarterNo]";;True;QuarterNo;GroupOnValue;;;;f2b0d001-b930-43d0-85aa-517c77289616
+921;Dia;DateTableTemplate_a9efc2b3-91e7-4948-a795-c71e8756b2ba;Integer;DayOfMonth;;False;False;False;True;Default;None;;Calculated;;DAY([Date]);;True;;GroupOnValue;;;;0b5b7238-05d1-4335-b4e1-9b9297e9354d
+63042;Ano;calendario;Integer;Regular;;False;False;False;True;Default;Sum;;Calculated;;'calendario'[DATA].[Ano];0;True;;GroupOnValue;;;;1f0df8f3-0bbb-4fcc-99fd-ec83b7e9dc4a
+63530;MES;calendario;Text;Regular;;False;False;False;True;Default;None;;Calculated;;'calendario'[DATA].[Mês];;True;;GroupOnValue;;;;c2aedff3-c615-4ba4-9590-d1d938ff2319
+64060;Trimestre;calendario;Integer;Regular;;False;False;False;True;Default;Sum;;Calculated;;'calendario'[DATA].[QuarterNo];0;True;;GroupOnValue;;;;354a451f-0b11-4400-bd52-eddd1a6f9a35
+64912;Dia;calendario;Integer;Regular;;False;False;False;True;Default;Sum;;Calculated;;'calendario'[DATA].[Dia];0;True;;GroupOnValue;;;;79f307ff-a7e1-40d3-99ad-c43aa4a5d9a1
+342900;AnoMes;calendario;Text;Regular;;False;False;False;True;Default;None;;Calculated;;"FORMAT('calendario'[Data], ""YYYY-MM"")";;True;;GroupOnValue;;;;2c3d2f74-38ce-47e0-9013-d0c054205be9
+197688;Ano;LocalDateTable_556fa874-73d3-438c-a3e1-7bed54761800;Integer;Years;;False;False;False;True;Default;None;;Calculated;;YEAR([Date]);;True;;GroupOnValue;;;;ef8cd439-69a5-47cc-b7a5-0a04035571bd
+197689;MonthNo;LocalDateTable_556fa874-73d3-438c-a3e1-7bed54761800;Integer;MonthOfYear;;False;False;False;True;Default;None;;Calculated;;MONTH([Date]);;True;;GroupOnValue;;;;af3a03f3-3183-43a2-8d6e-d17f8fac798b
+197690;Mês;LocalDateTable_556fa874-73d3-438c-a3e1-7bed54761800;Text;Months;;False;False;False;True;Default;None;;Calculated;;"FORMAT([Date], ""MMMM"")";;True;MonthNo;GroupOnValue;;;;57d849ee-ebca-4feb-81bb-c338d4901491
+197691;QuarterNo;LocalDateTable_556fa874-73d3-438c-a3e1-7bed54761800;Integer;QuarterOfYear;;False;False;False;True;Default;None;;Calculated;;INT(([MonthNo] + 2) / 3);;True;;GroupOnValue;;;;90bd77f8-c32b-472b-a504-077d4047070b
+197692;Trimestre;LocalDateTable_556fa874-73d3-438c-a3e1-7bed54761800;Text;Quarters;;False;False;False;True;Default;None;;Calculated;;"""Qtr "" & [QuarterNo]";;True;QuarterNo;GroupOnValue;;;;fe8d6d2f-2463-459b-9dc3-ec46807e0afd
+197693;Dia;LocalDateTable_556fa874-73d3-438c-a3e1-7bed54761800;Integer;DayOfMonth;;False;False;False;True;Default;None;;Calculated;;DAY([Date]);;True;;GroupOnValue;;;;c0acd417-6a50-4aaa-ab15-7417215b0783
+1127704;tempo_de_contrato;ft_contratos;Number;Regular;;False;False;False;True;Default;Sum;;Calculated;;;0.00;True;;GroupOnValue;;;;c7cc17cd-d5ae-43e5-8cb1-d3727fd2bb55
+;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;VAR DataInicio = 'ft_contratos'[data_vigencia];;;;;;;;
+;;;;;;;;;;;;;;;VAR DataFim = IF(;;;;;;;;
+;;;;;;;;;;;;;;;NOT ISBLANK('ft_contratos'[data_cancelamento]),;;;;;;;;
+;;;;;;;;;;;;;;;'ft_contratos'[data_cancelamento],;;;;;;;;
+;;;;;;;;;;;;;;;TODAY();;;;;;;;
+;;;;;;;;;;;;;;;);;;;;;;;
+;;;;;;;;;;;;;;;RETURN;;;;;;;;
+;;;;;;;;;;;;;;;DATEDIFF(DataInicio, DataFim, DAY) / 365;;;;;;;;
+1167633;faixa_etaria;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Calculated;;;;True;;GroupOnValue;;;;410a3995-3d51-406a-b762-edf6135cb967
+;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;VAR Idade = 'ft_contratos'[idade];;;;;;;;
+;;;;;;;;;;;;;;;RETURN;;;;;;;;
+;;;;;;;;;;;;;;;SWITCH(;;;;;;;;
+;;;;;;;;;;;;;;;TRUE(),;;;;;;;;
+;;;;;;;;;;;;;;;"ISBLANK(Idade) || Idade = 0, ""Desconhecida"",";;;;;;;;
+;;;;;;;;;;;;;;;"Idade >= 18 && Idade <= 24, ""18 a 24 anos"",";;;;;;;;
+;;;;;;;;;;;;;;;"Idade >= 25 && Idade <= 34, ""25 a 34 anos"",";;;;;;;;
+;;;;;;;;;;;;;;;"Idade >= 35 && Idade <= 44, ""35 a 44 anos"",";;;;;;;;
+;;;;;;;;;;;;;;;"Idade >= 45 && Idade <= 54, ""45 a 54 anos"",";;;;;;;;
+;;;;;;;;;;;;;;;"Idade >= 55 && Idade <= 64, ""55 a 64 anos"",";;;;;;;;
+;;;;;;;;;;;;;;;"Idade >= 65, ""65 anos ou mais"",";;;;;;;;
+;;;;;;;;;;;;;;;"""Desconhecida""";;;;;;;;
+;;;;;;;;;;;;;;;);;;;;;;;
+1257084;faixa_doacao;ft_contratos;Text;Regular;;False;False;False;True;Default;None;;Calculated;;;;True;ordem_faixa;GroupOnValue;;;;a30b6f23-06a1-47fb-a666-043c862040b7
+;;;;;;;;;;;;;;;VAR Valor = 'ft_contratos'[valor_doacao];;;;;;;;
+;;;;;;;;;;;;;;;RETURN;;;;;;;;
+;;;;;;;;;;;;;;;SWITCH(;;;;;;;;
+;;;;;;;;;;;;;;;TRUE(),;;;;;;;;
+;;;;;;;;;;;;;;;"Valor <= 30, ""Até R$30"",";;;;;;;;
+;;;;;;;;;;;;;;;"Valor <= 60, ""R$31 - R$60"",";;;;;;;;
+;;;;;;;;;;;;;;;"Valor <= 90, ""R$61 - R$90"",";;;;;;;;
+;;;;;;;;;;;;;;;"Valor <= 120, ""R$91 - R$120"",";;;;;;;;
+;;;;;;;;;;;;;;;"Valor <= 150, ""R$121 - R$150"",";;;;;;;;
+;;;;;;;;;;;;;;;"Valor <= 250, ""R$151 - R$250"",";;;;;;;;
+;;;;;;;;;;;;;;;"Valor <= 500, ""R$251 - R$500"",";;;;;;;;
+;;;;;;;;;;;;;;;"""Acima de R$500""";;;;;;;;
+;;;;;;;;;;;;;;;);;;;;;;;
+1277175;ordem_faixa;ft_contratos;Integer;Regular;;False;False;False;True;Default;Sum;;Calculated;;;0;True;;GroupOnValue;;;;f62c7cc5-5e24-4b91-b1ca-20a924f241d7
+;;;;;;;;;;;;;;;VAR Valor = 'ft_contratos'[valor_doacao];;;;;;;;
+;;;;;;;;;;;;;;;RETURN;;;;;;;;
+;;;;;;;;;;;;;;;SWITCH(;;;;;;;;
+;;;;;;;;;;;;;;;TRUE(),;;;;;;;;
+;;;;;;;;;;;;;;;Valor <= 30, 1,;;;;;;;;
+;;;;;;;;;;;;;;;Valor <= 60, 2,;;;;;;;;
+;;;;;;;;;;;;;;;Valor <= 90, 3,;;;;;;;;
+;;;;;;;;;;;;;;;Valor <= 120, 4,;;;;;;;;
+;;;;;;;;;;;;;;;Valor <= 150, 5,;;;;;;;;
+;;;;;;;;;;;;;;;Valor <= 250, 6,;;;;;;;;
+;;;;;;;;;;;;;;;Valor <= 500, 7,;;;;;;;;
+;;;;;;;;;;;;;;;8;;;;;;;;
+;;;;;;;;;;;;;;;);;;;;;;;
+1052323;Ano;LocalDateTable_15608601-22ad-489a-b1a3-27450e1c931a;Integer;Years;;False;False;False;True;Default;None;;Calculated;;YEAR([Date]);;True;;GroupOnValue;;;;137c09f5-36de-4e6b-b435-94b059c5aabe
+1052324;MonthNo;LocalDateTable_15608601-22ad-489a-b1a3-27450e1c931a;Integer;MonthOfYear;;False;False;False;True;Default;None;;Calculated;;MONTH([Date]);;True;;GroupOnValue;;;;23f9e412-17fd-4f70-bcd4-6f4d47f59a33
+1052325;Mês;LocalDateTable_15608601-22ad-489a-b1a3-27450e1c931a;Text;Months;;False;False;False;True;Default;None;;Calculated;;"FORMAT([Date], ""MMMM"")";;True;MonthNo;GroupOnValue;;;;287b8cc9-96d6-498f-9ab3-6cdc29c65cdf
+1052326;QuarterNo;LocalDateTable_15608601-22ad-489a-b1a3-27450e1c931a;Integer;QuarterOfYear;;False;False;False;True;Default;None;;Calculated;;INT(([MonthNo] + 2) / 3);;True;;GroupOnValue;;;;e01e3253-ae91-42c8-a8d7-4f792d51c0d4
+1052327;Trimestre;LocalDateTable_15608601-22ad-489a-b1a3-27450e1c931a;Text;Quarters;;False;False;False;True;Default;None;;Calculated;;"""Qtr "" & [QuarterNo]";;True;QuarterNo;GroupOnValue;;;;4fca9ab1-1166-418c-a679-2b1ee25e453b
+1052328;Dia;LocalDateTable_15608601-22ad-489a-b1a3-27450e1c931a;Integer;DayOfMonth;;False;False;False;True;Default;None;;Calculated;;DAY([Date]);;True;;GroupOnValue;;;;86734e23-c86b-45e9-88b6-dd59330f9eca
+1052331;Ano;LocalDateTable_aeecb9fc-d4ae-4804-b8d9-0b85a9924765;Integer;Years;;False;False;False;True;Default;None;;Calculated;;YEAR([Date]);;True;;GroupOnValue;;;;551637fc-fb46-499d-9ecb-1d3b4a600167
+1052332;MonthNo;LocalDateTable_aeecb9fc-d4ae-4804-b8d9-0b85a9924765;Integer;MonthOfYear;;False;False;False;True;Default;None;;Calculated;;MONTH([Date]);;True;;GroupOnValue;;;;3119cf2d-1443-43a1-bdfe-f36f7158793a
+1052333;Mês;LocalDateTable_aeecb9fc-d4ae-4804-b8d9-0b85a9924765;Text;Months;;False;False;False;True;Default;None;;Calculated;;"FORMAT([Date], ""MMMM"")";;True;MonthNo;GroupOnValue;;;;b3a1edb5-74b7-48e8-b9c0-470527e3881a
+1052334;QuarterNo;LocalDateTable_aeecb9fc-d4ae-4804-b8d9-0b85a9924765;Integer;QuarterOfYear;;False;False;False;True;Default;None;;Calculated;;INT(([MonthNo] + 2) / 3);;True;;GroupOnValue;;;;2a746735-c892-4221-ae97-7d19ec220c3d
+1052335;Trimestre;LocalDateTable_aeecb9fc-d4ae-4804-b8d9-0b85a9924765;Text;Quarters;;False;False;False;True;Default;None;;Calculated;;"""Qtr "" & [QuarterNo]";;True;QuarterNo;GroupOnValue;;;;c44efd94-ff35-4133-b443-38dd4173227c
+1052336;Dia;LocalDateTable_aeecb9fc-d4ae-4804-b8d9-0b85a9924765;Integer;DayOfMonth;;False;False;False;True;Default;None;;Calculated;;DAY([Date]);;True;;GroupOnValue;;;;fb3f0116-506b-43a6-a84f-76fe5b99437d
+1052358;Ano;LocalDateTable_ce8589f3-dfa9-4139-8e11-949086332468;Integer;Years;;False;False;False;True;Default;None;;Calculated;;YEAR([Date]);;True;;GroupOnValue;;;;567e2686-fc3c-42b9-bfca-207ff431f611
+1052359;MonthNo;LocalDateTable_ce8589f3-dfa9-4139-8e11-949086332468;Integer;MonthOfYear;;False;False;False;True;Default;None;;Calculated;;MONTH([Date]);;True;;GroupOnValue;;;;91881cc7-9409-48c1-b0bf-f22278e4c622
+1052360;Mês;LocalDateTable_ce8589f3-dfa9-4139-8e11-949086332468;Text;Months;;False;False;False;True;Default;None;;Calculated;;"FORMAT([Date], ""MMMM"")";;True;MonthNo;GroupOnValue;;;;637a51dd-8085-47b2-aec5-ebf3ff64c983
+1052361;QuarterNo;LocalDateTable_ce8589f3-dfa9-4139-8e11-949086332468;Integer;QuarterOfYear;;False;False;False;True;Default;None;;Calculated;;INT(([MonthNo] + 2) / 3);;True;;GroupOnValue;;;;88e9c0de-4c6f-4fcf-a782-f669e6962f76
+1052362;Trimestre;LocalDateTable_ce8589f3-dfa9-4139-8e11-949086332468;Text;Quarters;;False;False;False;True;Default;None;;Calculated;;"""Qtr "" & [QuarterNo]";;True;QuarterNo;GroupOnValue;;;;4b0a4b65-d518-4c4c-bcad-baa2ec883c31
+1052363;Dia;LocalDateTable_ce8589f3-dfa9-4139-8e11-949086332468;Integer;DayOfMonth;;False;False;False;True;Default;None;;Calculated;;DAY([Date]);;True;;GroupOnValue;;;;2f82c4c7-e5f3-4c7a-bea0-e7710cb40779
+1052367;Ano;LocalDateTable_a6d5da1c-041b-4447-bd77-8d6249ab9825;Integer;Years;;False;False;False;True;Default;None;;Calculated;;YEAR([Date]);;True;;GroupOnValue;;;;b465b913-c157-4850-b1ba-773f3dab1ce6
+1052368;MonthNo;LocalDateTable_a6d5da1c-041b-4447-bd77-8d6249ab9825;Integer;MonthOfYear;;False;False;False;True;Default;None;;Calculated;;MONTH([Date]);;True;;GroupOnValue;;;;f1eae07b-26b1-424a-8585-a9c153afe256
+1052369;Mês;LocalDateTable_a6d5da1c-041b-4447-bd77-8d6249ab9825;Text;Months;;False;False;False;True;Default;None;;Calculated;;"FORMAT([Date], ""MMMM"")";;True;MonthNo;GroupOnValue;;;;daf2f619-abd8-4d9e-b668-2a2ca0872285
+1052370;QuarterNo;LocalDateTable_a6d5da1c-041b-4447-bd77-8d6249ab9825;Integer;QuarterOfYear;;False;False;False;True;Default;None;;Calculated;;INT(([MonthNo] + 2) / 3);;True;;GroupOnValue;;;;e8502c10-9a78-40e2-a9eb-060d42c4df18
+1052371;Trimestre;LocalDateTable_a6d5da1c-041b-4447-bd77-8d6249ab9825;Text;Quarters;;False;False;False;True;Default;None;;Calculated;;"""Qtr "" & [QuarterNo]";;True;QuarterNo;GroupOnValue;;;;791e6837-a07e-4048-8919-9afda163fc69
+1052372;Dia;LocalDateTable_a6d5da1c-041b-4447-bd77-8d6249ab9825;Integer;DayOfMonth;;False;False;False;True;Default;None;;Calculated;;DAY([Date]);;True;;GroupOnValue;;;;bbe1dfcf-9800-4955-b522-ae0f4008c8a0
+1115810;Ano;LocalDateTable_043256e3-f5eb-45c3-a213-16960d0bd264;Integer;Years;;False;False;False;True;Default;None;;Calculated;;YEAR([Date]);;True;;GroupOnValue;;;;2fb446ae-ffac-413e-829b-c73849777e43
+1115811;MonthNo;LocalDateTable_043256e3-f5eb-45c3-a213-16960d0bd264;Integer;MonthOfYear;;False;False;False;True;Default;None;;Calculated;;MONTH([Date]);;True;;GroupOnValue;;;;7265eed5-958d-4706-9a2f-4e2641ad8261
+1115812;Mês;LocalDateTable_043256e3-f5eb-45c3-a213-16960d0bd264;Text;Months;;False;False;False;True;Default;None;;Calculated;;"FORMAT([Date], ""MMMM"")";;True;MonthNo;GroupOnValue;;;;29d67fdc-8b15-4968-85b5-42fa47e25940
+1115813;QuarterNo;LocalDateTable_043256e3-f5eb-45c3-a213-16960d0bd264;Integer;QuarterOfYear;;False;False;False;True;Default;None;;Calculated;;INT(([MonthNo] + 2) / 3);;True;;GroupOnValue;;;;fb340f05-4042-4fb8-bc9e-3e7269557967
+1115814;Trimestre;LocalDateTable_043256e3-f5eb-45c3-a213-16960d0bd264;Text;Quarters;;False;False;False;True;Default;None;;Calculated;;"""Qtr "" & [QuarterNo]";;True;QuarterNo;GroupOnValue;;;;ab9a1056-d48f-4100-a0ac-c45d82dc5784
+1115815;Dia;LocalDateTable_043256e3-f5eb-45c3-a213-16960d0bd264;Integer;DayOfMonth;;False;False;False;True;Default;None;;Calculated;;DAY([Date]);;True;;GroupOnValue;;;;9171079b-8fd3-46cf-92b3-b323e3ee2f0f
